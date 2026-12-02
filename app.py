@@ -1,5 +1,7 @@
 from pathlib import Path
 import shutil
+import tkinter as tk
+from tkinter import messagebox
 
 pasta = Path.home() / "Downloads"
 
@@ -34,3 +36,5 @@ for arquivo in pasta.iterdir():
         str(destino / arquivo.name)
     )
     print(f"{arquivo.name} --- {destino.name}")
+
+messagebox.showinfo("Sucesso", "Automação rodou perfeitamente")
